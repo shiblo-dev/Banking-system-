@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <section class="container mx-auto">
+      <div class="m-5">
+        <h1 class="text-center text-4xl font-bold my-3">
+          Your account details<span class="text-red-400"> showing !</span>
+        </h1>
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6 text-3xl font-semibold mx-auto"
+        >
+          <div class="bg-blue-200 p-8 rounded shadow-lg">
+            <p class="text-2xl">deposit</p>
+            <p class="text-4xl">$<span id="depositdollar">00</span></p>
+          </div>
+          <div class="bg-red-100 p-8 rounded shadow-lg">
+            <p class="text-2xl">Withdraw</p>
+            <p class="text-4xl">$<span id="withdraw">00</span></p>
+          </div>
+          <div class="bg-green-300 p-8 rounded shadow-lg">
+            <p class="text-2xl">Balance remaining</p>
+            <p class="text-4xl">$<span id="balance">00</span></p>
+          </div>
+        </div>
+      </div>
+      <section class="md:flex">
+        <div class="bg-cyan-200 m-4 rounded shadow-lg p-8 md:w-1/2">
+          <p class="text-2xl">please Deposit</p>
+          <input
+            id="depositinput"
+            class="block my-4 p-2 w-1/2 rounded bg-white"
+            type="number"
+            placeholder="$$"
+          />
+          <button
+            id="depositbtn"
+            class="bg-red-400 px-3 py-1 rounded text-white inline-block hover:bg-green-600 hover:text-black"
+          >
+            Confirm Deposit
+          </button>
+        </div>
+        <div class="bg-blue-200 m-4 rounded shadow-lg p-8 md:w-1/2">
+          <p class="text-2xl">Withdraw</p>
+          <input
+            id="withdrawinput"
+            class="block my-4 p-2 w-1/2 rounded bg-white"
+            type="number"
+            placeholder="$$"
+          />
+          <button
+            id="withdrawbtn"
+            class="bg-red-400 px-3 py-1 rounded text-white inline-block hover:bg-green-600 hover:text-black"
+          >
+            Confirm Withdraw
+          </button>
+        </div>
+      </section>
+    </section>
+    <script src="./home.js"></script>
+  </body>
+</html>
