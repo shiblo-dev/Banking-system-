@@ -1,16 +1,3 @@
-// document.getElementById("depositbtn").addEventListener("click", withdrawMoney);
-// function withdrawMoney() {
-//   const depositinput = document.getElementById("depositinput");
-//   const depositvalue = depositinput.innerText;
-
-//   const depositdollar = document.getElementById("depositdollar");
-
-//   const depositdollartext = depositdollar.innerText;
-//   depositdollartext.innerText =
-//     parseFloat(depositvalue) + parseFloat(depositdollartext);
-//   depositinput.value = "";
-// }
-// Deposit
 document.getElementById("depositbtn").addEventListener("click", depositMoney);
 
 function depositMoney() {
